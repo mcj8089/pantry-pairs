@@ -1,0 +1,80 @@
+========================================================
+Pantry Pairs  —  Game Info Sheet (English)
+========================================================
+
+[ 1. GAME INTRO ]
+Pantry Pairs is a cozy memory-match game set in a warm little kitchen.
+Cards are laid face-down on a wooden tray, each hiding a hand-drawn food:
+pizza, donut, strawberry, sushi, taco, cake, cookie, sandwich, popsicle,
+pretzel, cherry and thick-cut toast. Flip two cards at a time and remember
+where each treat lives.
+
+The classic flip-and-match rule is layered with combo scoring, star ratings,
+timed challenges, hint and shuffle boosters, and boss battles against a
+snack-stealing little monster. Ten levels grow from a relaxed 3x4 board to a
+6x4 midnight feast, so the game stays easy to pick up and still has room to
+make you think.
+
+[ 2. HOW TO PLAY ]
+1) Core rules
+   - Each level deals several pairs of food cards face-down on the tray.
+     All faces are briefly previewed, then hidden.
+   - Flip two cards: a matching pair stays face-up on the board, a mismatch
+     is shown for a moment and flips back.
+   - Clear every pair on the board to finish the level.
+
+2) Scoring
+   - Each successful pair is worth 100 base points.
+   - Consecutive correct pairs build a combo: +25, +50, +75 on and on.
+   - A wrong pair breaks the combo.
+   - At the end you earn a time bonus and a star bonus;
+     a flawless run (no misses) adds another +300.
+
+3) Stars
+   - Stars come from how few moves you used - fewer moves, more stars (1-3).
+   - Best score and best move count are saved per level.
+
+4) Boosters
+   - Hint (3 per level): highlights a matchable pair and peeks at both cards.
+   - Shuffle (2 per level): re-scatters all cards still on the tray.
+
+5) Levels and bosses
+   - 10 levels; boards grow from 3x4 (6 pairs) to 5x4 (10 pairs) and 6x4 (12 pairs).
+   - Levels 6 and 10 are boss levels featuring Munchy:
+       - he steals a card from the tray every so often and returns it later;
+       - the stronger boss also reshuffles the remaining cards;
+       - every matched pair damages him - empty his health bar to drive him off.
+   - Boss levels are timed; running out of time or stalling costs the run.
+
+6) Guidance
+   - First launch plays a step-by-step tutorial: a finger/mouse trail,
+     breathing highlight rings and speech bubbles explain flip -> match -> clear.
+   - If you sit idle for about 9 seconds, a hint ring points at a matchable pair.
+   - The tutorial can be skipped, and replayed any time from
+     Settings -> Gameplay Tutorial.
+
+7) Controls
+   - Desktop: click with the mouse; keyboard works across menus and panels.
+   - Mobile: single-finger tap, responsive layout for portrait and landscape,
+     safe-area aware for notched screens.
+
+[ 3. SEO KEYWORDS ]
+Primary:
+memory match game, flip and match, card matching game, casual browser game,
+free online memory game, html5 mini game
+Long tail:
+free memory game to play online, kitchen themed casual game, food matching game,
+match two cards, brain training memory game, relaxing quick game,
+no download browser game, memory trainer for kids and adults,
+memory match with boss fights
+Extra:
+pantry pairs, concentration card game, cozy puzzle game, hand-drawn food cards
+
+[ 4. CATEGORY ]
+Primary: Casual / Puzzle
+Sub: Memory Match, Card, Family & Kids, Brain Training
+Age rating: Everyone (6+)
+Session length: 1-3 minutes
+Platform: Desktop and mobile browsers (HTML5, no install)
+Players: Single player
+Website: https://pipygames.com
